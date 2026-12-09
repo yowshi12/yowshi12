@@ -1,5 +1,7 @@
 <h1 align="center">Hi, I'm Yoshikazu 👋</h1>
-<h3 align="center">Full-stack developer · Ruby on Rails · building things with AI</h3>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F7B500&center=true&vCenter=true&width=500&lines=Full-stack+developer+%F0%9F%92%BB;Ruby+on+Rails+%2B+AI+%F0%9F%A4%96;Building+apps+about+Japan+%F0%9F%87%AF%F0%9F%87%B5;Angler+who+never+eats+the+fish+%F0%9F%8E%A3" alt="Full-stack developer · Ruby on Rails + AI"/>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/yoshikazu-takeo-278b5340a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>

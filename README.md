@@ -8,7 +8,7 @@
 
 <p align="center">
   <!-- 👇 Replace this with your GIF link -->
-  <img src="https://media.tenor.com/VAS2mqIUKnAAAAAM/proof-pro.gif" width="400" alt="fun gif"/>
+  <img src="https://media.tenor.com/VAS2mqIUKnAAAAAM/proof-pro.gif" width="250" alt="fun gif"/>
 </p>
 
 ---

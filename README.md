@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Yoshikazu 👋</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F7B500&center=true&vCenter=true&width=500&lines=Full-stack+developer+%F0%9F%92%BB;Ruby+on+Rails+%2B+AI+%F0%9F%A4%96;Building+apps+about+Japan+%F0%9F%87%AF%F0%9F%87%B5;Angler+who+never+eats+the+fish+%F0%9F%8E%A3" alt="Full-stack developer · Ruby on Rails + AI"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F7B500&center=true&vCenter=true&width=500&lines=Full-stack+developer+%F0%9F%92%BB;Building+AI-powered+apps+with+Rails+%F0%9F%A4%96;Building+apps+about+Japan+%F0%9F%87%AF%F0%9F%87%B5;Angler+who+never+eats+the+fish+%F0%9F%8E%A3" alt="Full-stack developer · Ruby on Rails + AI"/>
 </p>
 
 <p align="center">

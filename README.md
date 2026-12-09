@@ -1,19 +1,3 @@
-## Hi there 👋
-
-<!--
-**yowshi12/yowshi12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <h1 align="center">Hi, I'm Yoshikazu 👋</h1>
 <h3 align="center">Full-stack developer · Ruby on Rails · building things with AI</h3>
 
@@ -32,27 +16,7 @@ Here are some ideas to get you started:
 ### 🐟 About me
 
 - 🎓 Graduated from the **Le Wagon Web Development Bootcamp**
-- 🏆 Built two apps, click the icons below to try them 👇
-
-<table align="center">
-  <tr>
-    <td align="center" width="160">
-      <a href="https://taolao-256f8c6d4b86.herokuapp.com/">
-        <img src="HANASHI_LOGO_URL" width="90" alt="HanashiAI logo"/><br/>
-        <b>HanashiAI</b>
-      </a><br/>
-      <sub>Speak Japanese with AI 🇯🇵</sub>
-    </td>
-    <td align="center" width="160">
-      <a href="https://reel-trips-yoshi-0139b78e4e56.herokuapp.com/">
-        <img src="REELTRIPS_LOGO_URL" width="90" alt="Reel Trips logo"/><br/>
-        <b>Reel Trips</b>
-      </a><br/>
-      <sub>AI fishing trip planner 🎣</sub>
-    </td>
-  </tr>
-</table>
-
+- 🏆 Built two apps: **HanashiAI** and **Reel Trips** (try them in 🚀 My apps below 👇)
 - 🌱 Currently learning new things and sharpening my fundamentals
 - 🔭 Planning my **next project**... stay tuned 👀
 - 💬 Ask me about **Rails, AI tool calling, or ...**
@@ -80,12 +44,26 @@ Here are some ideas to get you started:
 
 ---
 
-### 📊 GitHub stats
+### 🚀 My apps
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yowshi12&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yowshi12&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="180">
+      <a href="https://taolao-256f8c6d4b86.herokuapp.com/">
+        <img src="Hana-logo.png" width="100" alt="HanashiAI logo"/><br/>
+        <b>HanashiAI</b>
+      </a><br/>
+      <sub>Speak Japanese with AI 🇯🇵</sub>
+    </td>
+    <td align="center" width="180">
+      <a href="https://reel-trips-yoshi-0139b78e4e56.herokuapp.com/">
+        <img src="reellogo.png" width="100" alt="Reel Trips logo"/><br/>
+        <b>Reel Trips</b>
+      </a><br/>
+      <sub>AI fishing trip planner 🎣</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 

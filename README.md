@@ -23,6 +23,7 @@ Here are some ideas to get you started:
 </p>
 
 <p align="center">
+  <!-- 👇 Replace this with your GIF link -->
   <img src="https://media.tenor.com/VAS2mqIUKnAAAAAM/proof-pro.gif" width="400" alt="fun gif"/>
 </p>
 
@@ -31,12 +32,32 @@ Here are some ideas to get you started:
 ### 🐟 About me
 
 - 🎓 Graduated from the **Le Wagon Web Development Bootcamp**
-- 🏆 Built **[HanashiAI](https://taolao-256f8c6d4b86.herokuapp.com/)** (mobile app that helps tourists speak Japanese) and **[Reel Trips](https://reel-trips-d78f9f09582b.herokuapp.com/)** (AI fishing trip planner)
+- 🏆 Built two apps, click the icons below to try them 👇
+
+<table align="center">
+  <tr>
+    <td align="center" width="160">
+      <a href="https://taolao-256f8c6d4b86.herokuapp.com/">
+        <img src="HANASHI_LOGO_URL" width="90" alt="HanashiAI logo"/><br/>
+        <b>HanashiAI</b>
+      </a><br/>
+      <sub>Speak Japanese with AI 🇯🇵</sub>
+    </td>
+    <td align="center" width="160">
+      <a href="https://reel-trips-yoshi-0139b78e4e56.herokuapp.com/">
+        <img src="REELTRIPS_LOGO_URL" width="90" alt="Reel Trips logo"/><br/>
+        <b>Reel Trips</b>
+      </a><br/>
+      <sub>AI fishing trip planner 🎣</sub>
+    </td>
+  </tr>
+</table>
+
 - 🌱 Currently learning new things and sharpening my fundamentals
 - 🔭 Planning my **next project**... stay tuned 👀
 - 💬 Ask me about **Rails, AI tool calling, or ...**
 - 📫 How to reach me: **[LinkedIn](https://www.linkedin.com/in/yoshikazu-takeo-278b5340a/)** or **[email](mailto:takeoyoshikazu@gmail.com)**
-- ⚡ Fun fact: **...**
+- ⚡ Fun fact: I love fishing, but I never eat what I catch 🎣🐟
 
 ---
 
